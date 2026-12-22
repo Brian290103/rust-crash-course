@@ -1,0 +1,11 @@
+[package]
+name = "rust-crash-course"
+version = "0.1.0"
+edition = "2024"
+description = "A hands-on Rust crash course: small, runnable examples covering the core language features."
+license = "MIT"
+repository = "https://github.com/brian290103/rust-crash-course"
+keywords = ["rust", "tutorial", "crash-course", "learning"]
+categories = ["education"]
+
+[dependencies]
